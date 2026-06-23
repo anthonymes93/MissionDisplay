@@ -1,0 +1,33 @@
+{
+  "name": "anthontos-mission-display",
+  "version": "1.0.0",
+  "description": "Dedicated desktop wrapper for AnthonyOS Mission Display",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --linux --win --mac"
+  },
+  "keywords": [],
+  "author": "Anthony Meszaros",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.anthontos.mission-display",
+    "productName": "AnthonyOS Mission Display",
+    "directories": {
+      "output": "dist"
+    },
+    "linux": {
+      "target": "AppImage"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg"
+    }
+  }
+}
